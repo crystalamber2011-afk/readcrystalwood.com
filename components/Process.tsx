@@ -28,7 +28,7 @@ export default function Process() {
           {steps.map((step, index) => (
             <li key={step.title} className="flex gap-6">
               <span
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-steel-blue text-sm font-semibold text-white"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo text-sm font-semibold text-white shadow shadow-indigo/30"
                 aria-hidden="true"
               >
                 {index + 1}

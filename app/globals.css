@@ -7,6 +7,6 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-white text-phantom-violet antialiased;
+    @apply bg-gradient-to-br from-white via-phantom-violet/[0.03] to-steel-blue/[0.05] text-phantom-violet antialiased;
   }
 }

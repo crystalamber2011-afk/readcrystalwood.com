@@ -17,9 +17,9 @@ export default function BookCover({ src, alt, href }: BookCoverProps) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group block focus:outline-none focus:ring-2 focus:ring-steel-blue focus:ring-offset-2"
+      className="group block focus:outline-none focus:ring-2 focus:ring-orchid/50 focus:ring-offset-2"
     >
-      <div className="relative aspect-[2/3] overflow-hidden rounded-lg bg-phantom-violet/10 shadow-md transition-transform group-hover:scale-[1.02]">
+      <div className="relative aspect-[2/3] overflow-hidden rounded-lg bg-indigo/10 shadow-md shadow-indigo/10 transition-transform group-hover:scale-[1.02] group-hover:shadow-indigo/20">
         {error ? (
           <div
             className="flex h-full w-full items-center justify-center text-center text-sm text-phantom-violet/60"

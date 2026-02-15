@@ -17,7 +17,7 @@ export default function ContactForm() {
           id="name"
           name="name"
           required
-          className="w-full rounded-lg border border-phantom-violet/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-steel-blue focus:outline-none focus:ring-2 focus:ring-steel-blue/30"
+          className="w-full rounded-lg border border-indigo/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-orchid focus:outline-none focus:ring-2 focus:ring-orchid/40"
           placeholder="Your name"
         />
       </div>
@@ -30,7 +30,7 @@ export default function ContactForm() {
           id="email"
           name="email"
           required
-          className="w-full rounded-lg border border-phantom-violet/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-steel-blue focus:outline-none focus:ring-2 focus:ring-steel-blue/30"
+          className="w-full rounded-lg border border-indigo/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-orchid focus:outline-none focus:ring-2 focus:ring-orchid/40"
           placeholder="your@email.com"
         />
       </div>
@@ -43,13 +43,13 @@ export default function ContactForm() {
           name="message"
           rows={5}
           required
-          className="w-full rounded-lg border border-phantom-violet/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-steel-blue focus:outline-none focus:ring-2 focus:ring-steel-blue/30"
+          className="w-full rounded-lg border border-indigo/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-orchid focus:outline-none focus:ring-2 focus:ring-orchid/40"
           placeholder="Brief description of your project and timeline..."
         />
       </div>
       <button
         type="submit"
-        className="rounded-lg bg-steel-blue px-8 py-3 font-medium text-white transition-colors hover:bg-blueberry focus:outline-none focus:ring-2 focus:ring-steel-blue focus:ring-offset-2"
+        className="rounded-lg bg-indigo px-8 py-3 font-medium text-white transition-colors hover:bg-blueberry focus:outline-none focus:ring-2 focus:ring-orchid focus:ring-offset-2 shadow-md shadow-indigo/20"
       >
         Send message
       </button>

@@ -15,18 +15,18 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-phantom-violet/10 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-indigo/20 bg-phantom-violet/5 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4" aria-label="Main">
         <Link
           href="#hero"
-          className="font-serif text-lg font-semibold text-phantom-violet hover:text-steel-blue"
+          className="font-serif text-lg font-semibold text-phantom-violet hover:text-indigo"
         >
           Crystal Wood
         </Link>
         <button
           type="button"
           onClick={() => setOpen(!open)}
-          className="rounded p-2 text-phantom-violet hover:bg-phantom-violet/5 focus:outline-none focus:ring-2 focus:ring-steel-blue md:hidden"
+          className="rounded p-2 text-phantom-violet hover:bg-orchid/10 focus:outline-none focus:ring-2 focus:ring-orchid/50 md:hidden"
           aria-expanded={open}
           aria-controls="main-nav"
         >
@@ -47,7 +47,7 @@ export default function Header() {
         </button>
         <ul
           id="main-nav"
-          className={`absolute left-0 right-0 top-full flex flex-col gap-1 border-b border-phantom-violet/10 bg-white px-6 py-4 md:static md:flex md:flex-row md:border-0 md:bg-transparent md:py-0 md:px-0 ${
+          className={`absolute left-0 right-0 top-full flex flex-col gap-1 border-b border-indigo/20 bg-phantom-violet/5 px-6 py-4 md:static md:flex md:flex-row md:border-0 md:bg-transparent md:py-0 md:px-0 ${
             open ? 'block' : 'hidden md:flex'
           }`}
         >
@@ -56,7 +56,7 @@ export default function Header() {
               <Link
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="block rounded px-3 py-2 text-phantom-violet hover:bg-phantom-violet/5 hover:text-steel-blue focus:outline-none focus:ring-2 focus:ring-steel-blue"
+                className="block rounded px-3 py-2 text-phantom-violet hover:bg-orchid/10 hover:text-indigo focus:outline-none focus:ring-2 focus:ring-orchid/50"
               >
                 {link.label}
               </Link>

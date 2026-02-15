@@ -37,7 +37,7 @@ export default function Contact() {
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-steel-blue underline hover:text-blueberry focus:outline-none focus:ring-2 focus:ring-steel-blue focus:ring-offset-2"
+                  className="text-indigo underline hover:text-orchid focus:outline-none focus:ring-2 focus:ring-orchid/50 focus:ring-offset-2"
                 >
                   {link.label}
                 </a>
@@ -55,7 +55,7 @@ export default function Contact() {
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-steel-blue underline hover:text-blueberry focus:outline-none focus:ring-2 focus:ring-steel-blue focus:ring-offset-2"
+                  className="text-indigo underline hover:text-orchid focus:outline-none focus:ring-2 focus:ring-orchid/50 focus:ring-offset-2"
                 >
                   {link.label}
                 </a>

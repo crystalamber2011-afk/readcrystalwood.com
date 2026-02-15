@@ -12,7 +12,7 @@ export default function ThankYou() {
       </p>
       <Link
         href="/#contact"
-        className="mt-8 text-steel-blue underline hover:text-blueberry"
+        className="mt-8 text-indigo underline hover:text-orchid"
       >
         Return to site
       </Link>

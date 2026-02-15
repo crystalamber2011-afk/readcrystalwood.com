@@ -47,7 +47,7 @@ const works = [
 
 export default function SelectedWorks() {
   return (
-    <section id="works" className="bg-phantom-violet/5 py-16 md:py-24" aria-labelledby="works-heading">
+    <section id="works" className="bg-gradient-to-b from-steel-blue/5 to-orchid/5 py-16 md:py-24" aria-labelledby="works-heading">
       <div className="mx-auto max-w-6xl px-6">
         <h2 id="works-heading" className="mb-12 font-serif text-3xl font-semibold text-phantom-violet">
           Selected Publications
@@ -60,7 +60,7 @@ export default function SelectedWorks() {
               </div>
               <div>
                 <h3 className="font-serif text-xl font-semibold text-phantom-violet">{work.title}</h3>
-                <p className="mt-1 text-sm text-steel-blue">{work.subtitle}</p>
+                <p className="mt-1 text-sm text-blueberry">{work.subtitle}</p>
               </div>
             </div>
           ))}

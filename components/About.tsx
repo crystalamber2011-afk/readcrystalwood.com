@@ -2,7 +2,7 @@ export default function About() {
   return (
     <section
       id="about"
-      className="bg-phantom-violet/5 py-16 md:py-24"
+      className="bg-gradient-to-br from-phantom-violet/8 to-indigo/5 py-16 md:py-24"
       aria-labelledby="about-heading"
     >
       <div className="mx-auto max-w-4xl px-6">

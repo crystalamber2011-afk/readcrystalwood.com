@@ -71,17 +71,17 @@ export default function Services() {
           {services.map((service, i) => (
             <article
               key={service.title}
-              className="border-l-4 border-steel-blue pl-6 md:pl-8"
+              className="border-l-4 border-indigo pl-6 md:pl-8"
             >
               <h3 className="font-serif text-xl font-semibold text-phantom-violet">
                 {service.title}
               </h3>
               {service.subtitle && (
-                <p className="mt-1 text-sm text-steel-blue">{service.subtitle}</p>
+                <p className="mt-1 text-sm text-blueberry">{service.subtitle}</p>
               )}
               <p className="mt-4 leading-relaxed text-phantom-violet/90">{service.content}</p>
               {i < services.length - 1 && (
-                <hr className="mt-12 border-phantom-violet/10" aria-hidden="true" />
+                <hr className="mt-12 border-indigo/20" aria-hidden="true" />
               )}
             </article>
           ))}
