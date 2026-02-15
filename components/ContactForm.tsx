@@ -9,7 +9,7 @@ export default function ContactForm() {
     >
       <input type="hidden" name="form-name" value="contact" />
       <div>
-        <label htmlFor="name" className="mb-2 block text-sm font-medium text-phantom-violet">
+        <label htmlFor="name" className="mb-2 block text-sm font-medium text-foreground">
           Name
         </label>
         <input
@@ -17,12 +17,12 @@ export default function ContactForm() {
           id="name"
           name="name"
           required
-          className="w-full rounded-lg border border-indigo/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-orchid focus:outline-none focus:ring-2 focus:ring-orchid/40"
+          className="w-full rounded-lg border border-accent/50 bg-surface px-4 py-2 text-foreground placeholder-foreground/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50"
           placeholder="Your name"
         />
       </div>
       <div>
-        <label htmlFor="email" className="mb-2 block text-sm font-medium text-phantom-violet">
+        <label htmlFor="email" className="mb-2 block text-sm font-medium text-foreground">
           Email
         </label>
         <input
@@ -30,12 +30,12 @@ export default function ContactForm() {
           id="email"
           name="email"
           required
-          className="w-full rounded-lg border border-indigo/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-orchid focus:outline-none focus:ring-2 focus:ring-orchid/40"
+          className="w-full rounded-lg border border-accent/50 bg-surface px-4 py-2 text-foreground placeholder-foreground/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50"
           placeholder="your@email.com"
         />
       </div>
       <div>
-        <label htmlFor="message" className="mb-2 block text-sm font-medium text-phantom-violet">
+        <label htmlFor="message" className="mb-2 block text-sm font-medium text-foreground">
           Project & timeline
         </label>
         <textarea
@@ -43,13 +43,13 @@ export default function ContactForm() {
           name="message"
           rows={5}
           required
-          className="w-full rounded-lg border border-indigo/30 bg-white px-4 py-2 text-phantom-violet placeholder-phantom-violet/50 focus:border-orchid focus:outline-none focus:ring-2 focus:ring-orchid/40"
+          className="w-full rounded-lg border border-accent/50 bg-surface px-4 py-2 text-foreground placeholder-foreground/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/50"
           placeholder="Brief description of your project and timeline..."
         />
       </div>
       <button
         type="submit"
-        className="rounded-lg bg-indigo px-8 py-3 font-medium text-white transition-colors hover:bg-blueberry focus:outline-none focus:ring-2 focus:ring-orchid focus:ring-offset-2 shadow-md shadow-indigo/20"
+        className="rounded-lg bg-primary px-8 py-3 font-medium text-white transition-colors hover:bg-accent focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background shadow-md shadow-primary/40"
       >
         Send message
       </button>

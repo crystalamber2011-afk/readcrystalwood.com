@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import { useState } from 'react';
 
 interface BookCoverProps {
@@ -17,24 +16,23 @@ export default function BookCover({ src, alt, href }: BookCoverProps) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group block focus:outline-none focus:ring-2 focus:ring-orchid/50 focus:ring-offset-2"
+      className="group block w-28 shrink-0 sm:w-32 focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background"
     >
-      <div className="relative aspect-[2/3] overflow-hidden rounded-lg bg-indigo/10 shadow-md shadow-indigo/10 transition-transform group-hover:scale-[1.02] group-hover:shadow-indigo/20">
+      <div className="relative aspect-[2/3] overflow-hidden rounded-lg bg-accent/20 shadow-md shadow-primary/20 transition-transform group-hover:scale-[1.02] group-hover:shadow-primary/30">
         {error ? (
           <div
-            className="flex h-full w-full items-center justify-center text-center text-sm text-phantom-violet/60"
+            className="flex h-full w-full items-center justify-center p-2 text-center text-xs text-foreground/70"
             role="img"
             aria-label={alt}
           >
             {alt}
           </div>
         ) : (
-          <Image
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
             src={src}
             alt={alt}
-            fill
-            className="object-cover"
-            sizes="(max-width: 640px) 140px, 180px"
+            className="h-full w-full object-cover"
             onError={() => setError(true)}
           />
         )}

@@ -15,17 +15,26 @@ const images = [
   'quest_cover_5.jpg',
 ];
 
+if (!fs.existsSync(sourceDir)) {
+  console.warn('Source directory not found:', sourceDir);
+  console.warn('Images in public/images (if any) will be used. Add crystal_author_site_images for fresh copies.');
+}
+
 if (!fs.existsSync(destDir)) {
   fs.mkdirSync(destDir, { recursive: true });
 }
 
+let copied = 0;
 images.forEach((filename) => {
   const src = path.join(sourceDir, filename);
   const dest = path.join(destDir, filename);
   if (fs.existsSync(src)) {
     fs.copyFileSync(src, dest);
-    console.log(`Copied ${filename}`);
+    console.log('Copied:', filename);
+    copied++;
   } else {
-    console.warn(`Missing: ${filename}`);
+    console.warn('Missing:', filename);
   }
 });
+
+console.log(`Copy complete: ${copied}/${images.length} images`);

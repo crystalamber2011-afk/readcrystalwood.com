@@ -47,20 +47,18 @@ const works = [
 
 export default function SelectedWorks() {
   return (
-    <section id="works" className="bg-gradient-to-b from-steel-blue/5 to-orchid/5 py-16 md:py-24" aria-labelledby="works-heading">
+    <section id="works" className="bg-gradient-to-b from-accent/10 to-secondary/10 py-16 md:py-24" aria-labelledby="works-heading">
       <div className="mx-auto max-w-6xl px-6">
-        <h2 id="works-heading" className="mb-12 font-serif text-3xl font-semibold text-phantom-violet">
+        <h2 id="works-heading" className="mb-12 font-serif text-3xl font-semibold text-foreground">
           Selected Publications
         </h2>
         <div className="space-y-16">
           {works.map((work) => (
             <div key={work.title} className="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-8">
-              <div className=" shrink-0">
-                <BookCover src={work.cover} alt={work.title} href={work.href} />
-              </div>
+              <BookCover src={work.cover} alt={work.title} href={work.href} />
               <div>
-                <h3 className="font-serif text-xl font-semibold text-phantom-violet">{work.title}</h3>
-                <p className="mt-1 text-sm text-blueberry">{work.subtitle}</p>
+                <h3 className="font-serif text-xl font-semibold text-foreground">{work.title}</h3>
+                <p className="mt-1 text-sm text-accent">{work.subtitle}</p>
               </div>
             </div>
           ))}

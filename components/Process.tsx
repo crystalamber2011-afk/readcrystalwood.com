@@ -21,23 +21,23 @@ export default function Process() {
   return (
     <section id="process" className="py-16 md:py-24" aria-labelledby="process-heading">
       <div className="mx-auto max-w-4xl px-6">
-        <h2 id="process-heading" className="mb-12 font-serif text-3xl font-semibold text-phantom-violet">
+        <h2 id="process-heading" className="mb-12 font-serif text-3xl font-semibold text-foreground">
           How Working Together Looks
         </h2>
         <ol className="space-y-10">
           {steps.map((step, index) => (
             <li key={step.title} className="flex gap-6">
               <span
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo text-sm font-semibold text-white shadow shadow-indigo/30"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-white shadow shadow-primary/40"
                 aria-hidden="true"
               >
                 {index + 1}
               </span>
               <div>
-                <h3 className="font-serif text-lg font-semibold text-phantom-violet">
+                <h3 className="font-serif text-lg font-semibold text-foreground">
                   {step.title}
                 </h3>
-                <p className="mt-2 leading-relaxed text-phantom-violet/90">{step.content}</p>
+                <p className="mt-2 leading-relaxed text-foreground/90">{step.content}</p>
               </div>
             </li>
           ))}

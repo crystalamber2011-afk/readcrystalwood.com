@@ -2,11 +2,27 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --color-primary: #4a2c6f;
+  --color-secondary: #1f5f4a;
+  --color-accent: #3f5e8c;
+  --color-background: #0b0f14;
+  --color-text: #e8ecf1;
+  --color-surface: #141a22;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
   }
+  html,
   body {
-    @apply bg-gradient-to-br from-white via-phantom-violet/[0.03] to-steel-blue/[0.05] text-phantom-violet antialiased;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    min-height: 100vh;
   }
 }

@@ -6,13 +6,13 @@ export default function ThankYou() {
     <>
       <Header />
       <div className="mx-auto flex min-h-[60vh] max-w-2xl flex-col items-center justify-center px-6 text-center">
-      <h1 className="font-serif text-3xl font-semibold text-phantom-violet">Thank you</h1>
-      <p className="mt-4 text-phantom-violet/90">
+      <h1 className="font-serif text-3xl font-semibold text-foreground">Thank you</h1>
+      <p className="mt-4 text-foreground/90">
         Your message has been sent. I&apos;ll get back to you soon.
       </p>
       <Link
         href="/#contact"
-        className="mt-8 text-indigo underline hover:text-orchid"
+        className="mt-8 text-accent underline hover:text-secondary"
       >
         Return to site
       </Link>

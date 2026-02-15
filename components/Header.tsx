@@ -15,18 +15,18 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-indigo/20 bg-phantom-violet/5 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-accent/30 bg-background/95 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4" aria-label="Main">
         <Link
           href="#hero"
-          className="font-serif text-lg font-semibold text-phantom-violet hover:text-indigo"
+          className="font-serif text-lg font-semibold text-foreground hover:text-accent"
         >
           Crystal Wood
         </Link>
         <button
           type="button"
           onClick={() => setOpen(!open)}
-          className="rounded p-2 text-phantom-violet hover:bg-orchid/10 focus:outline-none focus:ring-2 focus:ring-orchid/50 md:hidden"
+          className="rounded p-2 text-foreground hover:bg-accent/20 focus:outline-none focus:ring-2 focus:ring-accent md:hidden"
           aria-expanded={open}
           aria-controls="main-nav"
         >
@@ -47,7 +47,7 @@ export default function Header() {
         </button>
         <ul
           id="main-nav"
-          className={`absolute left-0 right-0 top-full flex flex-col gap-1 border-b border-indigo/20 bg-phantom-violet/5 px-6 py-4 md:static md:flex md:flex-row md:border-0 md:bg-transparent md:py-0 md:px-0 ${
+          className={`absolute left-0 right-0 top-full flex flex-col gap-1 border-b border-accent/30 bg-background px-6 py-4 md:static md:flex md:flex-row md:border-0 md:bg-transparent md:py-0 md:px-0 ${
             open ? 'block' : 'hidden md:flex'
           }`}
         >
@@ -56,7 +56,7 @@ export default function Header() {
               <Link
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="block rounded px-3 py-2 text-phantom-violet hover:bg-orchid/10 hover:text-indigo focus:outline-none focus:ring-2 focus:ring-orchid/50"
+                className="block rounded px-3 py-2 text-foreground hover:bg-accent/20 hover:text-accent focus:outline-none focus:ring-2 focus:ring-accent"
               >
                 {link.label}
               </Link>
